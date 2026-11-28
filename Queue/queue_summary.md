@@ -20,11 +20,11 @@ Topics Covered in Queue:
 
 Example:
 Queue operations sequence:
-
+```
 Enqueue 10 → Queue: [10]
 Enqueue 20 → Queue: [10, 20]
 Dequeue → removes 10 → Queue: [20]
-
+```
 Key Points:
 - Queue ensures ordered processing
 - Insertion and deletion take constant time
