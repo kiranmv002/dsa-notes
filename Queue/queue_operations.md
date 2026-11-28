@@ -48,10 +48,11 @@ Dequeue():
         front = front + 1
 ```
 Time Complexity:
+```
 Enqueue Operation: O(1)
 Dequeue Operation: O(1)
 Front Operation: O(1)
-
+```
 Key Points:
 - Queue operations are simple and efficient
 - FIFO order is always maintained
