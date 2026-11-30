@@ -49,13 +49,13 @@ The recursive call is the last statement
 in the function.
 
 Example:
-
+```
 printNumbers(n):
     if n == 0:
         return
     print(n)
     return printNumbers(n-1)
-
+```
 Tail recursion is more memory efficient
 in some programming languages.
 
