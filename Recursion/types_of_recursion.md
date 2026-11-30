@@ -67,13 +67,13 @@ The recursive call happens first,
 before other operations.
 
 Example:
-
+```
 printNumbers(n):
     if n == 0:
         return
     printNumbers(n-1)
     print(n)
-
+```
 --------------------------------------------------
 
 5. Tree Recursion
