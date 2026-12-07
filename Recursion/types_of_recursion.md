@@ -81,11 +81,13 @@ printNumbers(n):
 A function calls itself multiple times.
 
 Example:
+```
 
 fibonacci(n):
     if n <= 1:
         return n
     return fibonacci(n-1) + fibonacci(n-2)
+```
 
 Here, each call creates multiple recursive calls,
 forming a tree-like structure.
