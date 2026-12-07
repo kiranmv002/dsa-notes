@@ -21,12 +21,14 @@ There are two types of Heap:
    - The largest element is at the root
 
 Example (Max Heap):
+```
 
         50
        /  \
      30    40
     /  \
    10   20
+```
 
 2. Min Heap
    - Parent node is smaller than or equal to its children
