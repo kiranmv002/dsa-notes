@@ -22,12 +22,13 @@ How it works:
 - Tree starts from a root node
 
 Example:
+```
         A
        / \
       B   C
      / \
     D   E
-
+```
 Here:
 - A is the root node
 - B and C are children of A
