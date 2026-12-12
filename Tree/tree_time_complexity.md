@@ -7,10 +7,11 @@ changes as the number of nodes increases.
 The complexity depends on the height of the tree.
 
 Basic Concept:
+```
 - Height of tree = number of levels
 - For balanced tree, height ≈ log n
 - For skewed tree, height ≈ n
-
+```
 Common Tree Operations:
 
 1. Traversal
